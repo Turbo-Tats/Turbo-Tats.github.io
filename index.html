@@ -123,6 +123,51 @@ section { padding-block: clamp(40px, 6vw, 72px); border-top: 1px solid var(--lin
 .pipeline i { font-style: normal; color: var(--muted); }
 .pipeline .loop { border-style: dashed; border-color: var(--accent); color: var(--accent); background: transparent; }
 
+/* Tended Home pipeline: a row of steps; stacks when its column is narrow */
+.flow { margin: 4px 0 0; container-type: inline-size; }
+.flow-grid {
+  display: grid; row-gap: 26px;
+  grid-template-columns: minmax(0, 1fr) 30px minmax(0, 1fr) 30px minmax(0, 1fr) 30px minmax(0, 1fr);
+}
+.flow .step {
+  display: grid; align-content: center; gap: 2px; text-align: center;
+  background: var(--surface); border: 1.5px solid var(--ink); border-radius: 10px; padding: 10px 8px;
+}
+.flow .step strong { font-family: var(--display); font-weight: 700; font-size: 0.98rem; line-height: 1.2; text-wrap: balance; }
+.flow .step span { font-size: 0.8rem; color: var(--muted); line-height: 1.35; text-wrap: balance; }
+.flow .step.out { border-width: 2.5px; }
+.flow .s1 { grid-area: 1 / 1; } .flow .s2 { grid-area: 1 / 3; } .flow .s3 { grid-area: 1 / 5; } .flow .s4 { grid-area: 1 / 7; }
+.flow .src { grid-area: 2 / 1; }
+.flow .a1 { grid-area: 1 / 2; } .flow .a2 { grid-area: 1 / 4; } .flow .a3 { grid-area: 1 / 6; }
+.flow .arrow { position: relative; align-self: center; height: 10px; }
+.flow .arrow::before { content: ""; position: absolute; left: 3px; right: 8px; top: 50%; height: 1.5px; margin-top: -0.75px; background: var(--ink); }
+.flow .arrow::after { content: ""; position: absolute; right: 2px; top: 50%; transform: translateY(-50%); border-left: 8px solid var(--ink); border-block: 5px solid transparent; }
+.flow .feed { grid-area: 2 / 2 / 3 / 7; align-self: center; height: 1.5px; background: var(--muted); }
+.flow .rise { grid-row: 2; position: relative; }
+.flow .r1 { grid-column: 5; }
+.flow .r2 { grid-column: 7; background: linear-gradient(var(--muted), var(--muted)) left center / 50% 1.5px no-repeat; }
+.flow .rise::before { content: ""; position: absolute; left: 50%; width: 1.5px; margin-left: -0.75px; top: -18px; bottom: calc(50% - 0.75px); background: var(--muted); }
+.flow .rise::after { content: ""; position: absolute; left: 50%; top: -25px; transform: translateX(-50%); border-bottom: 8px solid var(--muted); border-inline: 5px solid transparent; }
+.flow .src-m { display: none; }
+.flow figcaption { margin-top: 18px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 0.8rem; color: var(--muted); text-align: center; text-wrap: balance; }
+@container (max-width: 520px) {
+  .flow-grid { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+  .flow .src, .flow .feed, .flow .rise { display: none; }
+  .flow .s1 { grid-area: 1 / 1; } .flow .a1 { grid-area: 2 / 1; }
+  .flow .s2 { grid-area: 3 / 1; } .flow .a2 { grid-area: 4 / 1; }
+  .flow .s3 { grid-area: 5 / 1; } .flow .a3 { grid-area: 6 / 1; }
+  .flow .s4 { grid-area: 7 / 1; }
+  .flow .arrow { align-self: stretch; height: 30px; }
+  .flow .a2 { height: 40px; }
+  .flow .arrow::before { left: 50%; right: auto; top: 3px; bottom: 8px; width: 1.5px; height: auto; margin: 0 0 0 -0.75px; }
+  .flow .arrow::after { right: auto; left: 50%; top: auto; bottom: 2px; transform: translateX(-50%); border: 0; border-top: 8px solid var(--ink); border-inline: 5px solid transparent; }
+  .flow .src-m {
+    display: block; grid-area: 4 / 1; justify-self: center; align-self: center; transform: translateX(calc(50% + 16px));
+    font-size: 0.78rem; color: var(--muted); background: var(--surface); border: 1.5px solid var(--muted); border-radius: 8px; padding: 2px 10px;
+  }
+  .flow figcaption { text-align: left; }
+}
+
 .readout {
   min-width: 0; align-self: start; display: grid; gap: 0;
   border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--bg);
@@ -399,22 +444,39 @@ footer { padding-block: 28px 40px; color: var(--muted); font-size: 0.85rem; bord
     <div class="cases">
       <article class="case">
         <div class="body">
-          <p class="eyebrow">Side project · Fall 2026 · Discovery</p>
-          <h3>Why do homeowners find out what's broken only when it's expensive?</h3>
-          <p>Most homeowners don't know what to maintain or which upgrades are worth the money, and in two-income households, nobody owns the job of noticing what's wearing out. So problems surface in one of two costly ways: an emergency, like a failed water heater, or a buyer's inspection that flags everything at once. Tended Home is my idea for an app that does the remembering and prioritizing: what the house needs, when, and what it will cost locally. Before building anything, I'm talking to the people who have the problem.</p>
+          <p class="eyebrow">Side project · Fall 2026 · Prototype</p>
+          <h3>What does my house need, and what happens if I wait?</h3>
+          <p>Most new homeowners get a 30-page inspection report, skim it and file it away. Nobody tells them which items matter, which can wait or what waiting will cost. Tended Home turns that report into a home care guide. After discovery interviews, I built a working prototype on a real Denver home. Most of the work is in the data. Each number on screen points back to a finding, a local cost or a published lifespan.</p>
           <ul>
-            <li><strong>Interviewing recent buyers.</strong> Mostly dual-income households one to three years into their home: what they've fixed, what surprised them, and what they'd pay to stop being surprised.</li>
-            <li><strong>Studying why earlier apps stalled.</strong> Reviews of existing home apps tell the same story: hours of manual setup, then a payoff no better than a spreadsheet. My bet is to build the home profile automatically from the inspection report every buyer already has.</li>
-            <li><strong>Treating prioritization as the product.</strong> Cost is the top reason owners put off maintenance. The value is knowing which $200 fix prevents a $15,000 one.</li>
+            <li><strong>Extraction.</strong> An agent reads the report into structured findings, each with a code, severity, page and the home area it belongs to. Cosmetic items are scoped out rather than forced to fit.</li>
+            <li><strong>Costs and forecasts.</strong> Separate agents combine the findings with public records (system ages, permits, hail risk), research local repair prices and typical lifespans, and then model the chance each system fails and the cost of waiting at 1, 5 and 10 years. Every assumption is written down with its source.</li>
+            <li><strong>Built to run without a reviewer.</strong> Every file is checked against a schema, and every number keeps a pointer to its source, so a house doesn't need a person to check it. While I develop it, an audit agent checks full runs, and its fixes go into the prompts so every later house benefits.</li>
           </ul>
-          <p class="role"><strong>Next:</strong> Interview listing agents about what repair negotiations cost sellers, and test whether inspection reports can be read reliably enough to automate setup.</p>
+          <figure class="flow" aria-label="Tended Home data pipeline">
+            <div class="flow-grid">
+              <div class="step s1"><strong>Inspection report</strong><span>28-page PDF</span></div>
+              <span class="arrow a1" aria-hidden="true"></span>
+              <div class="step s2"><strong>Findings</strong><span>60 items → 10 areas</span></div>
+              <span class="arrow a2" aria-hidden="true"></span>
+              <div class="src-m">+ public records</div>
+              <div class="step s3"><strong>Local costs</strong><span>repair prices by item</span></div>
+              <span class="arrow a3" aria-hidden="true"></span>
+              <div class="step s4 out"><strong>Forecast</strong><span>cost now vs. waiting</span></div>
+              <div class="step src"><strong>Public records</strong><span>age, permits, hail risk</span></div>
+              <span class="feed" aria-hidden="true"></span>
+              <span class="rise r1" aria-hidden="true"></span>
+              <span class="rise r2" aria-hidden="true"></span>
+            </div>
+            <figcaption>Built to run per home without manual review · every file schema-checked · every number keeps its source</figcaption>
+          </figure>
+          <p class="role"><strong>Next:</strong> Demo with homeowners on their own address, and turn the JSON files into a real data model.</p>
         </div>
-        <div class="readout" aria-label="The problem in numbers">
-          <div class="rh"><span class="eyebrow">The problem</span><span class="pass">Discovery</span></div>
-          <div class="metric"><b>~$1,500</b><span>known, unfixed problems in the typical owner-occupied home</span></div>
-          <div class="metric"><b>~$1,900/yr</b><span>wear on the roof, HVAC and water heater</span></div>
-          <div class="metric"><b>70%</b><span>of agents cite inspection or repair issues when deals fall through</span></div>
-          <div class="metric"><b>15–20</b><span>homeowner interviews planned</span></div>
+        <div class="readout" aria-label="The prototype in numbers">
+          <div class="rh"><span class="eyebrow">The prototype</span><span class="pass">Working</span></div>
+          <div class="metric"><b>60</b><span>findings extracted from a 28-page report</span></div>
+          <div class="metric"><b>10</b><span>home areas forecast</span></div>
+          <div class="metric"><b>2</b><span>data sources per home: inspection report and public records</span></div>
+          <div class="metric"><b>0</b><span>numbers without a source</span></div>
         </div>
       </article>
     </div>
