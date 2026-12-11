@@ -1,0 +1,239 @@
+{
+  "systems": {
+    "roof": {
+      "last_full_install": {
+        "value": "2007",
+        "confidence": "medium",
+        "basis": "original-build roofing permit; 2016 permit withdrawn, 2026 permit partial (one slope)",
+        "sources": [
+          "denver_epermits"
+        ]
+      },
+      "age_years": {
+        "value": 19,
+        "unit": "years",
+        "confidence": "medium",
+        "basis": "2026 minus last_full_install; the 2026 partial repair doesn't reset age",
+        "sources": [
+          "denver_epermits"
+        ]
+      }
+    },
+    "hvac": {
+      "last_full_install": {
+        "value": "2007",
+        "confidence": "medium",
+        "basis": "two mechanical permits issued during original construction; none since",
+        "sources": [
+          "denver_epermits"
+        ]
+      },
+      "age_years": {
+        "value": 19,
+        "unit": "years",
+        "confidence": "medium",
+        "sources": [
+          "denver_epermits"
+        ]
+      }
+    },
+    "water_heater": {
+      "last_full_install": {
+        "value": "2007",
+        "confidence": "low",
+        "basis": "build-era plumbing permits; water heater not itemized; no plumbing or mechanical permits since 2007",
+        "sources": [
+          "denver_epermits"
+        ]
+      },
+      "age_years": {
+        "value": 19,
+        "unit": "years",
+        "confidence": "low",
+        "sources": [
+          "denver_epermits"
+        ]
+      }
+    },
+    "electrical": {
+      "last_full_install": {
+        "value": "2007",
+        "confidence": "medium",
+        "basis": "electrical permit during original construction; none since",
+        "sources": [
+          "denver_epermits"
+        ]
+      },
+      "age_years": {
+        "value": 19,
+        "unit": "years",
+        "confidence": "medium",
+        "sources": [
+          "denver_epermits"
+        ]
+      }
+    },
+    "plumbing": {
+      "last_full_install": {
+        "value": "2007",
+        "confidence": "medium",
+        "basis": "plumbing permits during original construction; none since",
+        "sources": [
+          "denver_epermits"
+        ]
+      },
+      "age_years": {
+        "value": 19,
+        "unit": "years",
+        "confidence": "medium",
+        "sources": [
+          "denver_epermits"
+        ]
+      }
+    },
+    "foundation": {
+      "last_full_install": {
+        "value": "2007",
+        "confidence": "high",
+        "basis": "new-building permit; no foundation permits since",
+        "sources": [
+          "denver_epermits"
+        ]
+      },
+      "age_years": {
+        "value": 19,
+        "unit": "years",
+        "confidence": "high",
+        "sources": [
+          "denver_epermits"
+        ]
+      }
+    },
+    "exterior": {
+      "last_full_install": {
+        "value": "2007",
+        "confidence": "medium",
+        "basis": "original construction; no siding scope found on later permits (2016 roofing-and-siding permit withdrawn, scope not read)",
+        "sources": [
+          "denver_epermits"
+        ]
+      },
+      "age_years": {
+        "value": 19,
+        "unit": "years",
+        "confidence": "medium",
+        "sources": [
+          "denver_epermits"
+        ]
+      }
+    },
+    "windows": {
+      "last_full_install": {
+        "value": "2007",
+        "confidence": "low",
+        "basis": "original construction; no window permits found, but like-for-like window replacement may not appear as its own permit",
+        "sources": [
+          "denver_epermits"
+        ]
+      },
+      "age_years": {
+        "value": 19,
+        "unit": "years",
+        "confidence": "low",
+        "sources": [
+          "denver_epermits"
+        ]
+      }
+    }
+  },
+  "building": {
+    "year_built": {
+      "value": 2007,
+      "unit": "year",
+      "confidence": "high",
+      "basis": "assessor and parcel layer agree",
+      "sources": [
+        "denver_assessor",
+        "denver_parcels"
+      ]
+    },
+    "living_area": {
+      "value": 1700,
+      "unit": "sqft",
+      "confidence": "high",
+      "basis": "928 first floor + 724 second floor",
+      "sources": [
+        "denver_assessor",
+        "denver_parcels"
+      ]
+    },
+    "stories": {
+      "value": 2,
+      "unit": "count",
+      "confidence": "high",
+      "sources": [
+        "denver_assessor"
+      ]
+    },
+    "basement_area": {
+      "value": 900,
+      "unit": "sqft",
+      "confidence": "high",
+      "sources": [
+        "denver_assessor"
+      ]
+    }
+  },
+  "sources": {
+    "census_geocoder": {
+      "name": "US Census Geocoder",
+      "retrieved_at": "2026",
+      "as_of": "Public_AR_Current"
+    },
+    "denver_parcels": {
+      "name": "Denver open data: parcels (ODC_PROP_PARCELS_A)",
+      "retrieved_at": "2026",
+      "as_of": null
+    },
+    "denver_assessor": {
+      "name": "Denver Property Record Search",
+      "retrieved_at": "2026",
+      "as_of": "tax year 2026"
+    },
+    "denver_epermits": {
+      "name": "Denver e-permits (Accela Citizen Access)",
+      "retrieved_at": "2026",
+      "as_of": null
+    },
+    "denver_open_permits": {
+      "name": "Denver open data: residential construction permits",
+      "retrieved_at": "2026",
+      "as_of": "2026"
+    },
+    "denver_landmarks": {
+      "name": "Denver open data: landmark districts and structures",
+      "retrieved_at": "2026",
+      "as_of": null
+    },
+    "fema_nfhl": {
+      "name": "FEMA National Flood Hazard Layer",
+      "retrieved_at": "2026",
+      "as_of": null
+    },
+    "nri_pasda": {
+      "name": "FEMA National Risk Index (PASDA mirror)",
+      "retrieved_at": "2026",
+      "as_of": "2023"
+    },
+    "epa_radon": {
+      "name": "EPA Map of Radon Zones",
+      "retrieved_at": "2026",
+      "as_of": "1993 zones, file 2024-06"
+    },
+    "phzmapi": {
+      "name": "phzmapi.org (PRISM/USDA hardiness wrapper)",
+      "retrieved_at": "2026",
+      "as_of": "2023 map"
+    }
+  }
+}

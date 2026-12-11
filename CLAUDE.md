@@ -7,6 +7,7 @@ Tatiana Crawford's portfolio site. GitHub Pages serves the `main` branch at http
 - `index.html`: the whole site. CSS design tokens at the top, page sections in the middle, and the knowledge-graph script at the bottom.
 - `smart-ingredients.html`: the full Smart Ingredients case study, served at `/smart-ingredients` (the old Squarespace URL still works). Long-form; the copy rules apply, and it can be rewritten for clarity. Images live in `images/smart-ingredients/`, and a figure hides itself until its image exists.
 - `coaching.html`: the coaching page, served at `/coaching`: who it's for, how it works, offers and prices, proof, FAQ, and a booking panel. Both booking buttons go to Calendly (https://calendly.com/turbotats/30min). Prices live only on this page. The testimonial slot is marked at the top of Proof.
+- `tended-home/`: the Tended Home prototype, a built app. Linked only from the Tended Home card in `#side`, and marked `noindex`. Don't edit it by hand: in the `tended-home` repo run `npm run build:demo` in `app/` (anonymized data, fictional address), then replace this folder with `app/dist-demo/`.
 - `404.html`: the "That page moved" page for old links. Keep its colors in step with `index.html`.
 - `CNAME`: `www.turbotats.com`. Don't change it.
 - `CLAUDE.local.md` and `private/` exist only on Tatiana's machine (gitignored). They hold her private career context. See "Source of truth."

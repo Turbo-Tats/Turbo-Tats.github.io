@@ -1,0 +1,2024 @@
+{
+  "method": {
+    "range": "p10_p50_p90",
+    "correlation": 0.3,
+    "simulation_runs": 200000
+  },
+  "home": {
+    "address": "123 Example St, Denver, CO",
+    "image_url": null,
+    "year_built": 2007,
+    "living_area_sqft": 1700,
+    "stories": 2,
+    "basement_sqft": 900,
+    "basement_finished_sqft": 0,
+    "inspection_pages": 28
+  },
+  "areas": [
+    {
+      "area_id": "plumbing_sewer",
+      "title": "Plumbing (sewer line)",
+      "state": "repair",
+      "safety": false,
+      "summary": "A few small plumbing items. The sewer line is almost certainly PVC from 2007, which rarely gives trouble.",
+      "next_step": "Clear the drain and cap yourself; book a plumber visit",
+      "approach_label": "DIY + plumber",
+      "cost_now": {
+        "low": 285,
+        "mid": 462,
+        "high": 752,
+        "approach": "pro",
+        "approach_note": "Cleaning the sink trap, swapping the cleanout cap and snugging the hose bib's packing nut are free or nearly free. A plumber re-supports the squeezed waste-stack joint; add a sewer camera check in the same visit if you'd like certainty."
+      },
+      "can_wait_note": "The main shutoff, saddle valve and corroded valves aren't leaking. They can wait for a single plumber visit in the next year.",
+      "cost_of_waiting": {
+        "1": {
+          "low": 137,
+          "mid": 200,
+          "high": 343
+        },
+        "5": {
+          "low": 484,
+          "mid": 705,
+          "high": 1209
+        },
+        "10": {
+          "low": 759,
+          "mid": 1106,
+          "high": 1897
+        }
+      },
+      "p_fail": {
+        "1": 0.1,
+        "5": 0.35,
+        "10": 0.55,
+        "reason": "Corroded valves and a compressed waste-stack joint tend to worsen slowly; a PVC sewer line from 2007 rarely gives trouble."
+      },
+      "risk_sentence": "Could grow over the next few years: corroded valves, a stressed waste-line joint",
+      "crossover_year": 2027,
+      "replacement_window": null,
+      "replacement_cost": null,
+      "monthly_set_aside": null,
+      "confidence": "low",
+      "confidence_note": "Lower confidence on a few prices: the corroded-valve and stack-joint jobs depend on what the plumber finds. The sewer line is likely PVC, so a sewer repair is unlikely; a camera check would settle it.",
+      "finding_ids": [
+        "3.9.1",
+        "5.2.1",
+        "5.4.1",
+        "5.4.2",
+        "5.5.1",
+        "5.5.2",
+        "5.5.3"
+      ],
+      "basis": [
+        {
+          "kind": "handoff",
+          "ref": "systems.plumbing.last_full_install",
+          "label": "Public records: plumbing installed 2007 (build permits), none since"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.plumbing.unknowns",
+          "label": "Public records: sewer line condition is unknown; a 2007 build almost certainly has a PVC line"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.plumbing.exposures",
+          "label": "Public records: cold waves are relatively moderate here (FEMA risk index)"
+        },
+        {
+          "kind": "finding",
+          "ref": "3.9.1",
+          "label": "Your inspection: outdoor faucet leaks when on (p. 5)"
+        },
+        {
+          "kind": "finding",
+          "ref": "5.2.1",
+          "label": "Your inspection: corrosion at the main shutoff (p. 9)"
+        },
+        {
+          "kind": "finding",
+          "ref": "5.4.1",
+          "label": "Your inspection: corroded supply valves (p. 12)"
+        },
+        {
+          "kind": "finding",
+          "ref": "5.4.2",
+          "label": "Your inspection: saddle valve installed (p. 12)"
+        },
+        {
+          "kind": "finding",
+          "ref": "5.5.1",
+          "label": "Your inspection: slow drain, 2nd-floor hall bath (p. 12)"
+        },
+        {
+          "kind": "finding",
+          "ref": "5.5.2",
+          "label": "Your inspection: waste-stack boot compressed; photos show PVC pipe with a rubber coupling (p. 13)"
+        },
+        {
+          "kind": "finding",
+          "ref": "5.5.3",
+          "label": "Your inspection: cleanout cap damaged (p. 13)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:drain_clear_diy",
+          "label": "Local cost: clearing a slow sink drain yourself is free"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:sewer_cleanout_cap_diy",
+          "label": "Local cost: new cleanout cap (DIY)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:hose_bib_packing_nut_diy",
+          "label": "Local cost: packing nut or Woodford repair kit (DIY)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:waste_stack_coupling_repair",
+          "label": "Local cost: re-support the waste-stack joint, Denver (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:sewer_camera_inspection",
+          "label": "Local cost: optional sewer camera check, Denver (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:supply_valve_corrosion_repair",
+          "label": "Local cost: replace a corroded supply valve, if it starts to leak"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:sewer_line_replacement",
+          "label": "Local cost: full sewer line replacement, the unlikely case (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:saddle_valve_to_rated_valve",
+          "label": "Local cost: swap the saddle valve for a rated valve"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:main_shutoff_valve_replace",
+          "label": "Local cost: replace the main shutoff valve"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:sewer_spot_repair",
+          "label": "Local cost: sewer spot repair, if the camera finds a defect (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:plumbing_water_damage_cleanup",
+          "label": "Local cost: water cleanup after a leak or backup, Denver"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:lifespan_pipes_and_valves",
+          "label": "Typical life: shutoff valves about 20 years; plastic waste pipe 50–80 years (InterNACHI, NAHB)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:scenario_plumbing",
+          "label": "Which repair a leak would likely need, and how likely each is"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:floor_drain_low_end",
+          "label": "Why basement leak cleanup sits at the low end: a floor drain nearby (inspection photo)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:crossover_threshold",
+          "label": "Why the small job could grow from 2027"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:qq_sewer_camera",
+          "label": "How your answer about a sewer camera check changes the numbers"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:p_fail_method",
+          "label": "How we estimate the chance of failure from age, the inspection and local weather"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:cost_of_waiting_method",
+          "label": "How we compare waiting with doing it on schedule, including yearly price rises"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:simulation_method",
+          "label": "How we turn local price ranges into a likely range (many simulated outcomes)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sewer_camera_inspected",
+          "text": "Has the sewer line been camera-inspected?",
+          "why": "A 2007 sewer line is almost certainly PVC, which rarely gives trouble. A camera check would confirm it.",
+          "answers": [
+            "Yes, it was fine",
+            "Yes, it had issues",
+            "No / not sure"
+          ],
+          "effects": {
+            "Yes, it was fine": {
+              "mode": "narrow",
+              "factor": 0.5,
+              "applies_to": [
+                "cost_of_waiting.1",
+                "cost_of_waiting.5",
+                "cost_of_waiting.10"
+              ],
+              "note": "Good news. A clean camera check takes much of the guesswork out."
+            },
+            "Yes, it had issues": {
+              "mode": "scale",
+              "factor": 1.5,
+              "applies_to": [
+                "cost_of_waiting.1",
+                "cost_of_waiting.5",
+                "cost_of_waiting.10"
+              ],
+              "note": "Thanks. Issues found on camera raise the likely cost of waiting."
+            },
+            "No / not sure": {
+              "mode": "none",
+              "factor": 1,
+              "note": "No problem. A camera check is the simplest next step here."
+            }
+          }
+        }
+      ],
+      "safety_fixes": [],
+      "seasonal_tasks": [
+        {
+          "id": "plumbing_spring_visit",
+          "season": "spring",
+          "text": "Clear the slow sink drain, cap the cleanout, snug the hose bib nut; plumber for the stack joint",
+          "safety": false,
+          "finding_ids": [
+            "5.5.1",
+            "5.5.2",
+            "5.5.3",
+            "3.9.1"
+          ]
+        },
+        {
+          "id": "plumbing_valve_visit",
+          "season": "summer",
+          "text": "One plumber visit for the main shutoff, saddle valve and corroded valves",
+          "safety": false,
+          "finding_ids": [
+            "5.2.1",
+            "5.4.1",
+            "5.4.2"
+          ]
+        },
+        {
+          "id": "plumbing_hose_bib_drain",
+          "season": "fall",
+          "text": "Disconnect hoses and drain the outdoor faucets before the first freeze",
+          "safety": false,
+          "finding_ids": [
+            "3.9.1"
+          ]
+        }
+      ]
+    },
+    {
+      "area_id": "roof",
+      "title": "Roof",
+      "state": "plan_replacement",
+      "safety": false,
+      "summary": "Your roof is 19 years old in a very high hail area. The original shingles look like 3-tab, and the back slope had a repair in 2026.",
+      "next_step": "Get a roof check and swap the flex downspout",
+      "approach_label": "roof check + downspout",
+      "cost_now": {
+        "low": 288,
+        "mid": 488,
+        "high": 844,
+        "approach": "pro",
+        "approach_note": "An independent roofer documents hail marks and worn shingles; many inspect for free, and hail damage is often an insurance matter. A handyman can put in a rigid downspout."
+      },
+      "can_wait_note": "Trimming the overhanging branches can wait until late winter, while trees are dormant. Re-roofing can wait for the roofer's report.",
+      "cost_of_waiting": {
+        "1": {
+          "low": 450,
+          "mid": 659,
+          "high": 980
+        },
+        "5": {
+          "low": 1079,
+          "mid": 1601,
+          "high": 2429
+        },
+        "10": {
+          "low": 1079,
+          "mid": 1601,
+          "high": 2433
+        }
+      },
+      "p_fail": {
+        "1": 0.25,
+        "5": 0.7,
+        "10": 0.92,
+        "reason": "Front Range asphalt roofs often last 15–20 years because of hail and strong sun, and the inspector saw possible hail marks and worn shingle surfaces."
+      },
+      "risk_sentence": "Likely in 2–8 years: 19-year-old shingles, very high hail area",
+      "crossover_year": 2027,
+      "replacement_window": {
+        "from": 2028,
+        "to": 2034
+      },
+      "replacement_cost": {
+        "low": 9868,
+        "mid": 13341,
+        "high": 18041
+      },
+      "monthly_set_aside": {
+        "low": 103,
+        "mid": 139,
+        "high": 188
+      },
+      "confidence": "medium",
+      "confidence_note": "Medium confidence. Roof size comes from the city's building outline (about 18 squares), but the pitch isn't on record, so we allow 17–19 squares. A roofer's measurement narrows this.",
+      "finding_ids": [
+        "3.4.1",
+        "4.2.1",
+        "4.5.1",
+        "4.5.2"
+      ],
+      "basis": [
+        {
+          "kind": "handoff",
+          "ref": "systems.roof.last_full_install",
+          "label": "Public records: roof installed 2007 (build permit)"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.roof.last_work",
+          "label": "Public records: back slope repaired 2026, 9 squares; doesn't reset the roof's age"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.roof.size",
+          "label": "Public records: about 18 squares total, from the city building outline (medium confidence)"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.roof.exposures",
+          "label": "Public records: hail risk is very high here (FEMA risk index)"
+        },
+        {
+          "kind": "finding",
+          "ref": "3.4.1",
+          "label": "Your inspection: trees overhang the roof (p. 3)"
+        },
+        {
+          "kind": "finding",
+          "ref": "4.2.1",
+          "label": "Your inspection: cracked flex-tube downspout (p. 7)"
+        },
+        {
+          "kind": "finding",
+          "ref": "4.5.1",
+          "label": "Your inspection: possible hail damage; photos suggest 3-tab shingles (p. 8)"
+        },
+        {
+          "kind": "finding",
+          "ref": "4.5.2",
+          "label": "Your inspection: shingle surface wearing off (p. 8)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:roof_inspection_after_hail",
+          "label": "Local cost: roof inspection after hail, Denver"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:downspout_rigid_replace",
+          "label": "Local cost: one rigid downspout, Denver-adjusted"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:tree_trim_over_roof",
+          "label": "Local cost: trim limbs over the roof, Denver (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:roof_replacement_architectural",
+          "label": "Local cost: whole-roof replacement, 17–19 squares of architectural shingles, Colorado (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:roof_shingle_repair",
+          "label": "Local cost: spot shingle repair, Denver"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:roof_leak_interior_damage",
+          "label": "Local cost: ceiling repair after a leak, Denver"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:lifespan_roof_front_range",
+          "label": "Typical life: asphalt shingles on the Front Range (Colorado Roofing Association, InspectandTest)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:roof_size",
+          "label": "Why we price the whole roof, about 18 squares"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:crossover_threshold",
+          "label": "Why the small job could grow from 2027"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:replacement_window_threshold",
+          "label": "How we set the replacement window"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:qq_roof_work",
+          "label": "How your answer about recent roof work changes the numbers"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:p_fail_method",
+          "label": "How we estimate the chance of failure from age, the inspection and local weather"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:cost_of_waiting_method",
+          "label": "How we compare waiting with doing it on schedule, including yearly price rises"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:simulation_method",
+          "label": "How we turn local price ranges into a likely range (many simulated outcomes)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "roof_work_since_2026_repair",
+          "text": "Any roof work or insurance claims since the 2026 repair?",
+          "why": "Work or claims after the 2026 repair would tell us more about the roof's condition.",
+          "answers": [
+            "Yes",
+            "No",
+            "Not sure"
+          ],
+          "effects": {
+            "Yes": {
+              "mode": "narrow",
+              "factor": 0.6,
+              "note": "Thanks. Recent work tells us more about the roof, so the range is tighter."
+            },
+            "No": {
+              "mode": "narrow",
+              "factor": 0.8,
+              "note": "Good to know. The range tightens a little."
+            },
+            "Not sure": {
+              "mode": "none",
+              "factor": 1,
+              "note": "No problem. Your permits or your insurer can tell you."
+            }
+          }
+        }
+      ],
+      "safety_fixes": [],
+      "seasonal_tasks": [
+        {
+          "id": "roof_tree_trim",
+          "season": "winter",
+          "text": "Trim branches over the roof while trees are dormant",
+          "safety": false,
+          "finding_ids": [
+            "3.4.1"
+          ]
+        },
+        {
+          "id": "roof_spring_check",
+          "season": "spring",
+          "text": "Roof check, and a rigid downspout in place of the flex tube",
+          "safety": false,
+          "finding_ids": [
+            "4.5.1",
+            "4.5.2",
+            "4.2.1"
+          ]
+        },
+        {
+          "id": "roof_after_hail_look",
+          "season": "summer",
+          "text": "After a big hailstorm, look over the roof and gutters from the ground",
+          "safety": false,
+          "finding_ids": [
+            "4.5.1"
+          ]
+        }
+      ]
+    },
+    {
+      "area_id": "air_conditioner",
+      "title": "Air conditioner",
+      "state": "plan_replacement",
+      "safety": false,
+      "summary": "Your AC still runs, but it's 19 years old and uses R-22, so it's time to start setting a little aside.",
+      "next_step": "Book a spring tune-up and add a drain safety switch",
+      "approach_label": "tune-up + DIY",
+      "cost_now": {
+        "low": 305,
+        "mid": 453,
+        "high": 683,
+        "approach": "pro",
+        "approach_note": "One HVAC visit covers the tune-up and a float switch that turns the AC off if its drain clogs. Re-wrapping the line insulation is an easy DIY job."
+      },
+      "can_wait_note": "No need to replace a working AC early. Keep it serviced and set a little aside each month; replacement can wait until it stops cooling or needs a big repair.",
+      "cost_of_waiting": {
+        "1": {
+          "low": 256,
+          "mid": 375,
+          "high": 553
+        },
+        "5": {
+          "low": 641,
+          "mid": 961,
+          "high": 1482
+        },
+        "10": {
+          "low": 641,
+          "mid": 961,
+          "high": 1482
+        }
+      },
+      "p_fail": {
+        "1": 0.2,
+        "5": 0.65,
+        "10": 0.9,
+        "reason": "At 19 years it is past the typical 15–20 year life, and R-22 makes big repairs costly, so most units this age are replaced within a few years."
+      },
+      "risk_sentence": "Likely in 2–8 years: 19 years old, R-22 refrigerant",
+      "crossover_year": 2030,
+      "replacement_window": {
+        "from": 2028,
+        "to": 2034
+      },
+      "replacement_cost": {
+        "low": 7501,
+        "mid": 9486,
+        "high": 12010
+      },
+      "monthly_set_aside": {
+        "low": 78,
+        "mid": 99,
+        "high": 125
+      },
+      "confidence": "medium",
+      "confidence_note": "Medium confidence. The data plate dates the unit to 2007, and its model number points to a 3-ton system, so the replacement price is fairly well known.",
+      "finding_ids": [
+        "7.4.1",
+        "7.4.2",
+        "7.4.3",
+        "7.4.4"
+      ],
+      "basis": [
+        {
+          "kind": "handoff",
+          "ref": "systems.hvac.last_full_install",
+          "label": "Public records: heating and cooling installed 2007 (build permits)"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.hvac.age_years",
+          "label": "Public records: system is 19 years old (medium confidence)"
+        },
+        {
+          "kind": "finding",
+          "ref": "7.4.1",
+          "label": "Your inspection: older cooling system (p. 21)"
+        },
+        {
+          "kind": "finding",
+          "ref": "7.4.2",
+          "label": "Your inspection: no secondary condensate drain (p. 21)"
+        },
+        {
+          "kind": "finding",
+          "ref": "7.4.3",
+          "label": "Your inspection: refrigerant line insulation damaged (p. 21)"
+        },
+        {
+          "kind": "finding",
+          "ref": "7.4.4",
+          "label": "Inspection photo: Rheem data plate, made 05/2007, R-22, 3-ton model (p. 22)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:ac_tune_up",
+          "label": "Local cost: AC tune-up, Denver area (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:ac_condensate_float_switch",
+          "label": "Local cost: condensate float switch, Denver-adjusted (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:ac_line_insulation_diy",
+          "label": "Local cost: DIY line insulation and UV tape (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:ac_replacement",
+          "label": "Local cost: new 2.5–3 ton AC and coil, Denver (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:ac_r22_recharge_per_lb",
+          "label": "Local cost: R-22 top-off, per pound (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:ac_emergency_premium",
+          "label": "Local cost: after-hours and peak-season premium (2026)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:lifespan_ac",
+          "label": "Typical life: central AC 15–20 years (InterNACHI, Lennox, HVAC.com)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:emergency_premium_use",
+          "label": "How after-hours premiums are counted"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:replacement_window_threshold",
+          "label": "How we set the replacement window"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:qq_ac_service",
+          "label": "How your answer about recent AC service changes the numbers"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:scenario_ac_breakdown",
+          "label": "What a breakdown would likely cost on top of the replacement"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:p_fail_method",
+          "label": "How we estimate the chance of failure from age, the inspection and local weather"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:cost_of_waiting_method",
+          "label": "How we compare waiting with doing it on schedule, including yearly price rises"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:simulation_method",
+          "label": "How we turn local price ranges into a likely range (many simulated outcomes)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ac_serviced_recently",
+          "text": "Has the AC been serviced in the last 2 years?",
+          "why": "Regular service helps an older AC last and lowers the chance of a surprise repair.",
+          "answers": [
+            "Yes",
+            "No",
+            "Not sure"
+          ],
+          "effects": {
+            "Yes": {
+              "mode": "narrow",
+              "factor": 0.7,
+              "applies_to": [
+                "cost_of_waiting.1",
+                "cost_of_waiting.5"
+              ],
+              "note": "Recent service means fewer surprises, so the near-term range is tighter."
+            },
+            "No": {
+              "mode": "scale",
+              "factor": 1.1,
+              "applies_to": [
+                "cost_of_waiting.1",
+                "cost_of_waiting.5"
+              ],
+              "note": "Without recent service, near-term costs run a little higher. A spring tune-up helps."
+            },
+            "Not sure": {
+              "mode": "none",
+              "factor": 1,
+              "note": "No problem. A spring tune-up covers it either way."
+            }
+          }
+        }
+      ],
+      "safety_fixes": [],
+      "seasonal_tasks": [
+        {
+          "id": "ac_spring_tune_up",
+          "season": "spring",
+          "text": "AC tune-up, with a float switch on the condensate drain",
+          "safety": false,
+          "finding_ids": [
+            "7.4.1",
+            "7.4.2",
+            "7.4.4"
+          ]
+        },
+        {
+          "id": "ac_line_rewrap",
+          "season": "spring",
+          "text": "Re-wrap the AC's refrigerant line with new foam insulation",
+          "safety": false,
+          "finding_ids": [
+            "7.4.3"
+          ]
+        }
+      ]
+    },
+    {
+      "area_id": "furnace",
+      "title": "Furnace",
+      "state": "plan_replacement",
+      "safety": false,
+      "summary": "Your furnace is 19 years old and still working. Regular service keeps it going while you set money aside.",
+      "next_step": "Book a furnace tune-up and add a condensate neutralizer",
+      "approach_label": "tune-up + neutralizer",
+      "cost_now": {
+        "low": 262,
+        "mid": 369,
+        "high": 521,
+        "approach": "pro",
+        "approach_note": "A heating tech can add the neutralizer during the tune-up. It protects the drain line and basement floor from acidic condensate."
+      },
+      "can_wait_note": "The drip pan can wait and go in with the AC float switch visit or with the next furnace. Replacement can wait until the furnace needs a major repair.",
+      "cost_of_waiting": {
+        "1": {
+          "low": 185,
+          "mid": 274,
+          "high": 404
+        },
+        "5": {
+          "low": 583,
+          "mid": 870,
+          "high": 1288
+        },
+        "10": {
+          "low": 583,
+          "mid": 870,
+          "high": 1288
+        }
+      },
+      "p_fail": {
+        "1": 0.12,
+        "5": 0.5,
+        "10": 0.85,
+        "reason": "Furnaces typically last 15–25 years; at 19, the chance of a major repair rises each winter."
+      },
+      "risk_sentence": "Likely in 3–10 years: 19 years old, near the end of its typical life",
+      "crossover_year": 2031,
+      "replacement_window": {
+        "from": 2029,
+        "to": 2036
+      },
+      "replacement_cost": {
+        "low": 5501,
+        "mid": 7598,
+        "high": 10509
+      },
+      "monthly_set_aside": {
+        "low": 46,
+        "mid": 63,
+        "high": 88
+      },
+      "confidence": "low",
+      "confidence_note": "Lower confidence on the small jobs: the neutralizer price is a rough local estimate. The furnace's age and replacement price are better known.",
+      "finding_ids": [
+        "7.3.1",
+        "7.3.2",
+        "7.3.3"
+      ],
+      "basis": [
+        {
+          "kind": "handoff",
+          "ref": "systems.hvac.last_full_install",
+          "label": "Public records: heating and cooling installed 2007 (build permits)"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.hvac.exposures",
+          "label": "Public records: cold waves are relatively moderate here (FEMA risk index)"
+        },
+        {
+          "kind": "finding",
+          "ref": "7.3.1",
+          "label": "Your inspection: condensate neutralizer missing; photos show a gas furnace draining to a floor drain (p. 20)"
+        },
+        {
+          "kind": "finding",
+          "ref": "7.3.2",
+          "label": "Your inspection: older system, near its expected life (p. 20)"
+        },
+        {
+          "kind": "finding",
+          "ref": "7.3.3",
+          "label": "Your inspection: no drip pan under the furnace (p. 20)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:furnace_tune_up",
+          "label": "Local cost: furnace tune-up, Denver (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:furnace_condensate_neutralizer",
+          "label": "Local cost: condensate neutralizer installed (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:furnace_drip_pan",
+          "label": "Local cost: secondary drip pan, if added later (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:furnace_replacement_high_efficiency",
+          "label": "Local cost: new high-efficiency furnace, Denver (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:furnace_emergency_premium_winter",
+          "label": "Local cost: winter after-hours premium (2026)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:lifespan_furnace",
+          "label": "Typical life: gas furnace 15–25 years (InterNACHI)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:emergency_premium_use",
+          "label": "How after-hours premiums are counted"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:replacement_window_threshold",
+          "label": "How we set the replacement window"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:p_fail_method",
+          "label": "How we estimate the chance of failure from age, the inspection and local weather"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:cost_of_waiting_method",
+          "label": "How we compare waiting with doing it on schedule, including yearly price rises"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:simulation_method",
+          "label": "How we turn local price ranges into a likely range (many simulated outcomes)"
+        }
+      ],
+      "questions": [],
+      "safety_fixes": [],
+      "seasonal_tasks": [
+        {
+          "id": "furnace_winter_service",
+          "season": "winter",
+          "text": "Furnace tune-up, with a condensate neutralizer added",
+          "safety": false,
+          "finding_ids": [
+            "7.3.1",
+            "7.3.2"
+          ]
+        },
+        {
+          "id": "furnace_fall_filter",
+          "season": "fall",
+          "text": "Change the furnace filter before heating season",
+          "safety": false,
+          "finding_ids": [
+            "7.3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "area_id": "exterior_paint",
+      "title": "Exterior paint",
+      "state": "maintain",
+      "safety": false,
+      "summary": "Some paint and caulk has worn through, and one window's trim has moisture damage.",
+      "next_step": "Pull mulch back from siding; repair trim in spring",
+      "approach_label": "DIY + handyman",
+      "cost_now": {
+        "low": 846,
+        "mid": 1384,
+        "high": 2297,
+        "approach": "handyman",
+        "approach_note": "Raking soil and mulch back from the siding and caulking gaps are DIY jobs. A handyman can repair the trim at the two upper windows and touch up worn paint; ask them to check the framing behind the trim."
+      },
+      "can_wait_note": "Fine to leave this winter; caulk and paint need warmer weather. Where siding meets concrete or the roof, a siding pro can add flashing later. A full repaint isn't needed yet.",
+      "cost_of_waiting": {
+        "1": {
+          "low": 126,
+          "mid": 278,
+          "high": 654
+        },
+        "5": {
+          "low": 368,
+          "mid": 820,
+          "high": 1947
+        },
+        "10": {
+          "low": 466,
+          "mid": 1090,
+          "high": 2670
+        }
+      },
+      "p_fail": {
+        "1": 0.2,
+        "5": 0.6,
+        "10": 0.85,
+        "reason": "Worn paint lets water into trim and siding, Denver sun and hail shorten paint life, and moisture damage has already started at one window."
+      },
+      "risk_sentence": "Likely to spread in the next few years: worn paint, moisture at window trim",
+      "crossover_year": 2027,
+      "replacement_window": null,
+      "replacement_cost": null,
+      "monthly_set_aside": null,
+      "confidence": "medium",
+      "confidence_note": "Medium confidence. Photos show painted lap siding and trim damage at two upper windows; damage behind the trim can't be seen until it's opened up.",
+      "finding_ids": [
+        "3.2.1",
+        "3.2.2",
+        "3.2.3",
+        "3.5.3"
+      ],
+      "basis": [
+        {
+          "kind": "handoff",
+          "ref": "systems.exterior.last_full_install",
+          "label": "Public records: exterior from original 2007 construction"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.exterior.exposures",
+          "label": "Public records: hail risk is very high here (FEMA risk index)"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.exterior.unknowns",
+          "label": "Public records: siding material and paint history are unknown"
+        },
+        {
+          "kind": "finding",
+          "ref": "3.2.1",
+          "label": "Your inspection: gaps around pipes and wires not sealed (p. 1)"
+        },
+        {
+          "kind": "finding",
+          "ref": "3.2.2",
+          "label": "Your inspection: worn paint and sealant; photos show painted lap siding (p. 1)"
+        },
+        {
+          "kind": "finding",
+          "ref": "3.2.3",
+          "label": "Your inspection: siding too close to the ground (p. 2)"
+        },
+        {
+          "kind": "finding",
+          "ref": "3.5.3",
+          "label": "Your inspection: moisture damage at trim; photos mark two upper windows (p. 5)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:caulk_seal_penetrations_diy",
+          "label": "Local cost: exterior sealant (DIY)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:siding_clearance_diy",
+          "label": "Local cost: raking soil and mulch back from siding is free"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:window_trim_rot_repair",
+          "label": "Local cost: repair rotted trim at two upper windows"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:siding_clearance_correction_pro",
+          "label": "Local cost: flashing where siding meets concrete or roof, later"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:spot_paint_and_seal_handyman",
+          "label": "Local cost: spot paint and re-seal, Denver handyman (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:siding_section_replacement",
+          "label": "Local cost: siding section after moisture damage, Denver"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:exterior_repaint_full",
+          "label": "Local cost: full repaint, for reference only (2026)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:lifespan_exterior_paint_denver",
+          "label": "Typical life: exterior paint in Denver 5–10 years (Denver painters)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:crossover_threshold",
+          "label": "Why the small job could grow from 2027"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:p_fail_method",
+          "label": "How we estimate the chance of failure from age, the inspection and local weather"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:cost_of_waiting_method",
+          "label": "How we compare waiting with doing it on schedule, including yearly price rises"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:simulation_method",
+          "label": "How we turn local price ranges into a likely range (many simulated outcomes)"
+        }
+      ],
+      "questions": [],
+      "safety_fixes": [],
+      "seasonal_tasks": [
+        {
+          "id": "exterior_spring_caulk",
+          "season": "spring",
+          "text": "Caulk gaps around pipes, vents and wires once days stay above 40°F",
+          "safety": false,
+          "finding_ids": [
+            "3.2.1"
+          ]
+        },
+        {
+          "id": "exterior_summer_trim_paint",
+          "season": "summer",
+          "text": "Repair the window trim and touch up worn paint; ask about siding that sits too low",
+          "safety": false,
+          "finding_ids": [
+            "3.5.3",
+            "3.2.2",
+            "3.2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "area_id": "water_heater",
+      "title": "Water heater",
+      "state": "plan_replacement",
+      "safety": true,
+      "summary": "Two quick safety steps, then set a little aside: it's a gas Bradford White heater, likely about 19 years old.",
+      "next_step": "Turn it down to 120°F and have the vent reconnected",
+      "approach_label": "DIY + plumber",
+      "cost_now": {
+        "low": 150,
+        "mid": 245,
+        "high": 401,
+        "approach": "pro",
+        "approach_note": "Turning the dial is free. A licensed plumber reconnects the separated vent in the attic in one short visit and can look at the corroded pipe fittings."
+      },
+      "can_wait_note": "The corroded connectors can wait and be replaced with the new heater. If yours is newer than records suggest, replacement may be years away.",
+      "cost_of_waiting": {
+        "1": {
+          "low": 428,
+          "mid": 629,
+          "high": 927
+        },
+        "5": {
+          "low": 1073,
+          "mid": 1583,
+          "high": 2348
+        },
+        "10": {
+          "low": 1212,
+          "mid": 1800,
+          "high": 2683
+        }
+      },
+      "p_fail": {
+        "1": 0.3,
+        "5": 0.8,
+        "10": 0.95,
+        "reason": "Tank water heaters typically last 8–12 years. Records suggest about 19, but it may have been replaced without a permit, so we allow for a younger heater."
+      },
+      "risk_sentence": "Likely in 1–5 years: about 19 years old, corrosion at the pipes",
+      "crossover_year": 2029,
+      "replacement_window": {
+        "from": 2027,
+        "to": 2031
+      },
+      "replacement_cost": {
+        "low": 2002,
+        "mid": 3001,
+        "high": 4504
+      },
+      "monthly_set_aside": {
+        "low": 33,
+        "mid": 50,
+        "high": 75
+      },
+      "confidence": "low",
+      "confidence_note": "Wider range. The heater's age isn't on record, and its label wasn't photographed. A floor drain beside it keeps leak cleanup costs low. Answering the age question narrows this.",
+      "finding_ids": [
+        "5.6.1",
+        "5.6.2",
+        "5.7.1",
+        "5.7.2"
+      ],
+      "basis": [
+        {
+          "kind": "handoff",
+          "ref": "systems.water_heater.last_full_install",
+          "label": "Public records: likely installed 2007 (build-era plumbing permits; heater not listed)"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.water_heater.age_years",
+          "label": "Public records: about 19 years old (low confidence)"
+        },
+        {
+          "kind": "finding",
+          "ref": "5.6.1",
+          "label": "Your inspection: water over 130°F (p. 14)"
+        },
+        {
+          "kind": "finding",
+          "ref": "5.6.2",
+          "label": "Your inspection: corrosion on pipes at the heater (p. 14)"
+        },
+        {
+          "kind": "finding",
+          "ref": "5.7.1",
+          "label": "Your inspection: single-wall vent; photo shows a gas Bradford White Defender, rating plate not shown (p. 15)"
+        },
+        {
+          "kind": "finding",
+          "ref": "5.7.2",
+          "label": "Your inspection: vent separated in the attic (p. 15)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:wh_lower_temperature_diy",
+          "label": "Local cost: turning the dial to 120°F is free"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:wh_vent_reconnect",
+          "label": "Local cost: reconnect the attic vent, Front Range (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:wh_connector_dielectric_replace",
+          "label": "Local cost: replace corroded connectors, if done before replacement (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:wh_replacement_gas_with_bvent",
+          "label": "Local cost: new 40–50 gallon gas heater with B-vent, Denver (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:wh_tank_failure_water_damage",
+          "label": "Local cost: basement water cleanup after a tank leak, Denver"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:floor_drain_low_end",
+          "label": "Why leak cleanup sits at the low end: a floor drain beside the heater (inspection photo, p. 17)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:lifespan_water_heater",
+          "label": "Typical life: tank water heater 8–12 years (DOE via Lennox, Angi, InspectAPedia)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:replacement_window_threshold",
+          "label": "How we set the replacement window"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:confidence_factor",
+          "label": "Why this range is wider"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:qq_water_heater_age",
+          "label": "How your answer about the heater's age changes the numbers"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:p_fail_method",
+          "label": "How we estimate the chance of failure from age, the inspection and local weather"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:cost_of_waiting_method",
+          "label": "How we compare waiting with doing it on schedule, including yearly price rises"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:simulation_method",
+          "label": "How we turn local price ranges into a likely range (many simulated outcomes)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "water_heater_age",
+          "text": "How old is your water heater?",
+          "why": "Records don't list the water heater, and its label wasn't in the inspection photos. The label on the tank shows the year it was made.",
+          "answers": [
+            "Under 10 years",
+            "Over 10 years",
+            "Not sure"
+          ],
+          "effects": {
+            "Under 10 years": {
+              "mode": "shift_window",
+              "factor": 4,
+              "note": "A newer heater pushes replacement out a few years."
+            },
+            "Over 10 years": {
+              "mode": "narrow",
+              "factor": 0.6,
+              "applies_to": [
+                "cost_of_waiting.1",
+                "cost_of_waiting.5",
+                "cost_of_waiting.10"
+              ],
+              "note": "That matches our estimate, so the range is tighter."
+            },
+            "Not sure": {
+              "mode": "none",
+              "factor": 1,
+              "note": "No problem. The label on the tank shows its age; you can answer later."
+            }
+          }
+        }
+      ],
+      "safety_fixes": [
+        {
+          "id": "water_heater_set_120",
+          "finding_id": "5.6.1",
+          "fix": "Turn the water heater down to 120°F",
+          "cost_label": "Free · 5 min",
+          "cost_max": 0,
+          "steps": [
+            "Find the temperature dial on the front of the tank, near the bottom.",
+            "Turn it to 120°F. On many dials that's marked \"Hot\" or sits just below it.",
+            "After a few hours, check a kitchen tap with a cooking thermometer."
+          ]
+        },
+        {
+          "id": "water_heater_vent_reconnect",
+          "finding_id": "5.7.2",
+          "fix": "Have a pro reconnect the water heater vent in the attic",
+          "cost_label": "$150–$400 · pro",
+          "cost_max": 400,
+          "steps": [
+            "Call a licensed plumber or heating tech and mention the vent is separated in the attic.",
+            "They reconnect and secure the vent and check that it draws properly.",
+            "Until the visit, make sure a working CO alarm is near the bedrooms."
+          ]
+        }
+      ],
+      "seasonal_tasks": [
+        {
+          "id": "water_heater_dial_check",
+          "season": "winter",
+          "text": "Check the water heater is set to 120°F",
+          "safety": true,
+          "finding_ids": [
+            "5.6.1"
+          ]
+        },
+        {
+          "id": "water_heater_vent_visit",
+          "season": "winter",
+          "text": "Have the water heater's attic vent reconnected",
+          "safety": true,
+          "finding_ids": [
+            "5.7.2"
+          ]
+        }
+      ]
+    },
+    {
+      "area_id": "window_screens",
+      "title": "Window screens",
+      "state": "maintain",
+      "safety": false,
+      "summary": "Some screens are worn or missing, and a few windows don't open smoothly.",
+      "next_step": "Rescreen worn screens and order the missing ones",
+      "approach_label": "DIY + window tech",
+      "cost_now": {
+        "low": 739,
+        "mid": 1171,
+        "high": 1893,
+        "approach": "pro",
+        "approach_note": "Rescreening the half screens is an easy DIY job with a kit. A window tech can adjust the balance rods in two windows and reseat the primary bedroom window in one visit."
+      },
+      "can_wait_note": "Fine to leave this winter. Do it in spring, before bug season.",
+      "cost_of_waiting": {
+        "1": {
+          "low": 22,
+          "mid": 39,
+          "high": 70
+        },
+        "5": {
+          "low": 78,
+          "mid": 140,
+          "high": 253
+        },
+        "10": {
+          "low": 99,
+          "mid": 180,
+          "high": 329
+        }
+      },
+      "p_fail": {
+        "1": 0.1,
+        "5": 0.4,
+        "10": 0.65,
+        "reason": "Weathered screens tear a little more each season, and a window off its track gets harder to adjust over time."
+      },
+      "risk_sentence": "Minor over the next few years: weathered screens, sticky windows",
+      "crossover_year": 2033,
+      "replacement_window": null,
+      "replacement_cost": null,
+      "monthly_set_aside": null,
+      "confidence": "low",
+      "confidence_note": "Wider range. Window age isn't firm in public records, and the photos show at least three worn screens but not the total.",
+      "finding_ids": [
+        "3.5.1",
+        "3.5.2",
+        "9.6.1",
+        "9.6.3"
+      ],
+      "basis": [
+        {
+          "kind": "handoff",
+          "ref": "systems.windows.last_full_install",
+          "label": "Public records: windows likely original to 2007 (low confidence)"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.windows.unknowns",
+          "label": "Public records: window count, frame and glass type are unknown"
+        },
+        {
+          "kind": "finding",
+          "ref": "3.5.1",
+          "label": "Your inspection: weathered screens; photos show at least three (p. 4)"
+        },
+        {
+          "kind": "finding",
+          "ref": "3.5.2",
+          "label": "Your inspection: missing screens (p. 4)"
+        },
+        {
+          "kind": "finding",
+          "ref": "9.6.1",
+          "label": "Your inspection: balance rods, living room and 2nd-floor bedroom (p. 26)"
+        },
+        {
+          "kind": "finding",
+          "ref": "9.6.3",
+          "label": "Your inspection: primary bedroom window not sitting in its track (p. 27)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:rescreen_diy",
+          "label": "Local cost: rescreen kit per screen (DIY)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:new_window_screen",
+          "label": "Local cost: new screen for an opening without one"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:window_balance_replace",
+          "label": "Local cost: window balance, per window"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:window_adjustment_out_of_square",
+          "label": "Local cost: adjust a window in its track, Denver"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:quantities_estimated",
+          "label": "How we estimated the number of screens and windows"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:confidence_factor",
+          "label": "Why this range is wider"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:p_fail_method",
+          "label": "How we estimate the chance of failure from age, the inspection and local weather"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:cost_of_waiting_method",
+          "label": "How we compare waiting with doing it on schedule, including yearly price rises"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:simulation_method",
+          "label": "How we turn local price ranges into a likely range (many simulated outcomes)"
+        }
+      ],
+      "questions": [],
+      "safety_fixes": [],
+      "seasonal_tasks": [
+        {
+          "id": "screens_spring_rescreen",
+          "season": "spring",
+          "text": "Rescreen worn screens and replace the missing ones before bug season",
+          "safety": false,
+          "finding_ids": [
+            "3.5.1",
+            "3.5.2"
+          ]
+        },
+        {
+          "id": "windows_spring_adjust",
+          "season": "spring",
+          "text": "Have the sticky windows adjusted",
+          "safety": false,
+          "finding_ids": [
+            "9.6.1",
+            "9.6.3"
+          ]
+        }
+      ]
+    },
+    {
+      "area_id": "concrete",
+      "title": "Concrete spalling and scaling",
+      "state": "maintain",
+      "safety": true,
+      "summary": "Some concrete is flaking from freeze-thaw, and a few flagstones are loose underfoot.",
+      "next_step": "Reset the loose flagstones; seal the concrete next fall",
+      "approach_label": "handyman + DIY seal",
+      "cost_now": {
+        "low": 297,
+        "mid": 524,
+        "high": 927,
+        "approach": "handyman",
+        "approach_note": "A handyman can re-bed the loose stones in a few hours. Sealing the walks and garage floor is a DIY job that slows more flaking."
+      },
+      "can_wait_note": "Sealing and patching the garage floor can wait until early fall. Until the flagstones are reset, take care on that path.",
+      "cost_of_waiting": {
+        "1": {
+          "low": 58,
+          "mid": 164,
+          "high": 339
+        },
+        "5": {
+          "low": 183,
+          "mid": 499,
+          "high": 1026
+        },
+        "10": {
+          "low": 262,
+          "mid": 755,
+          "high": 1572
+        }
+      },
+      "p_fail": {
+        "1": 0.15,
+        "5": 0.45,
+        "10": 0.7,
+        "reason": "Flaking concrete widens with each freeze-thaw winter, especially where deicers are used, and the inspector notes some areas may need replacing."
+      },
+      "risk_sentence": "Likely to spread over the next few winters: freeze-thaw and deicers",
+      "crossover_year": 2027,
+      "replacement_window": null,
+      "replacement_cost": null,
+      "monthly_set_aside": null,
+      "confidence": "low",
+      "confidence_note": "Wider range. No measured map shows this lot's walks or patio, so the size of a section that might need replacing is an estimate.",
+      "finding_ids": [
+        "3.3.1",
+        "3.3.2",
+        "11.2.1"
+      ],
+      "basis": [
+        {
+          "kind": "finding",
+          "ref": "3.3.1",
+          "label": "Your inspection: flaking on walks and patio (p. 3)"
+        },
+        {
+          "kind": "finding",
+          "ref": "3.3.2",
+          "label": "Your inspection: loose or uneven flagstone (p. 3)"
+        },
+        {
+          "kind": "finding",
+          "ref": "11.2.1",
+          "label": "Your inspection: flaking on the garage floor (p. 27)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:flagstone_reset",
+          "label": "Local cost: reset loose flagstone, Denver handyman (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:concrete_sealer_diy",
+          "label": "Local cost: penetrating concrete sealer (DIY)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:concrete_spall_patch",
+          "label": "Local cost: patch flaking spots, if needed"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:concrete_slab_section_replace",
+          "label": "Local cost: replace a walk or patio section, Denver"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:concrete_freeze_thaw",
+          "label": "How freeze-thaw and deicers wear concrete (FHWA, Concrete Network)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:quantities_estimated",
+          "label": "How we estimated concrete areas"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:crossover_threshold",
+          "label": "Why the small job could grow from 2027"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:p_fail_method",
+          "label": "How we estimate the chance of failure from age, the inspection and local weather"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:cost_of_waiting_method",
+          "label": "How we compare waiting with doing it on schedule, including yearly price rises"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:simulation_method",
+          "label": "How we turn local price ranges into a likely range (many simulated outcomes)"
+        }
+      ],
+      "questions": [],
+      "safety_fixes": [
+        {
+          "id": "flagstone_reset",
+          "finding_id": "3.3.2",
+          "fix": "Reset the loose flagstones on the path",
+          "cost_label": "$150–$600 · handyman",
+          "cost_max": 600,
+          "steps": [
+            "Mark the stones that rock or sit uneven.",
+            "Lift each one, level the sand or mortar bed underneath, and set it back flush.",
+            "A handy person can do this in an afternoon; a handyman takes a few hours."
+          ]
+        }
+      ],
+      "seasonal_tasks": [
+        {
+          "id": "concrete_winter_deicer",
+          "season": "winter",
+          "text": "Use sand or a concrete-safe deicer instead of rock salt",
+          "safety": false,
+          "finding_ids": [
+            "3.3.1",
+            "11.2.1"
+          ]
+        },
+        {
+          "id": "flagstone_spring_reset",
+          "season": "spring",
+          "text": "Reset the loose flagstones once the ground thaws",
+          "safety": true,
+          "finding_ids": [
+            "3.3.2"
+          ]
+        },
+        {
+          "id": "concrete_fall_seal",
+          "season": "fall",
+          "text": "Patch the garage floor and seal walks and floor before the first freeze",
+          "safety": false,
+          "finding_ids": [
+            "3.3.1",
+            "11.2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "area_id": "fencing",
+      "title": "Fencing and gating",
+      "state": "maintain",
+      "safety": false,
+      "summary": "The fence needs fresh stain, and one section is damaged.",
+      "next_step": "Repair the gate and damaged section; stain next summer",
+      "approach_label": "DIY + handyman",
+      "cost_now": {
+        "low": 265,
+        "mid": 491,
+        "high": 976,
+        "approach": "handyman",
+        "approach_note": "An anti-sag kit often straightens a drooping gate. A handyman can replace broken boards or a post. Staining is a weekend DIY job that adds years to the wood."
+      },
+      "can_wait_note": "Fine to leave this winter; stain it next summer.",
+      "cost_of_waiting": {
+        "1": {
+          "low": 72,
+          "mid": 101,
+          "high": 140
+        },
+        "5": {
+          "low": 392,
+          "mid": 563,
+          "high": 792
+        },
+        "10": {
+          "low": 724,
+          "mid": 1069,
+          "high": 1522
+        }
+      },
+      "p_fail": {
+        "1": 0.05,
+        "5": 0.3,
+        "10": 0.6,
+        "reason": "Unstained wood weathers fast in Denver sun; a well-kept wood fence lasts about 20 years, and this one is likely original."
+      },
+      "risk_sentence": "Likely in 5–10 years without stain: weathered wood, one damaged section",
+      "crossover_year": 2035,
+      "replacement_window": null,
+      "replacement_cost": null,
+      "monthly_set_aside": null,
+      "confidence": "low",
+      "confidence_note": "Wider range. Fence length comes from the city's lot and building outlines, but the fence's age and exact run aren't on record.",
+      "finding_ids": [
+        "3.10.1",
+        "3.10.2"
+      ],
+      "basis": [
+        {
+          "kind": "finding",
+          "ref": "3.10.1",
+          "label": "Your inspection: fence needs paint, stain or sealant (p. 6)"
+        },
+        {
+          "kind": "finding",
+          "ref": "3.10.2",
+          "label": "Your inspection: damaged section; photos show damage at two gates (p. 6)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:fence_section_repair",
+          "label": "Local cost: repair one fence section, Denver"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:fence_gate_repair_diy",
+          "label": "Local cost: anti-sag gate kit (DIY)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:fence_gate_repair_pro",
+          "label": "Local cost: gate repair by a handyman, if the post is loose"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:fence_stain_diy",
+          "label": "Local cost: fence stain per foot (DIY)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:fence_replacement_wood",
+          "label": "Local cost: new wood privacy fence per foot, Denver (2026)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:lifespan_fence_stain",
+          "label": "Typical life: fence stain 2–3 years (Sherwin-Williams, Lowe's)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:lifespan_wood_fence",
+          "label": "Typical life: a well-kept wood fence about 20 years (Lowe's)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:quantities_estimated",
+          "label": "How we estimated fence length"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:p_fail_method",
+          "label": "How we estimate the chance of failure from age, the inspection and local weather"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:cost_of_waiting_method",
+          "label": "How we compare waiting with doing it on schedule, including yearly price rises"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:simulation_method",
+          "label": "How we turn local price ranges into a likely range (many simulated outcomes)"
+        }
+      ],
+      "questions": [],
+      "safety_fixes": [],
+      "seasonal_tasks": [
+        {
+          "id": "fence_summer_stain",
+          "season": "summer",
+          "text": "Repair the gates and damaged section, then clean and stain the fence",
+          "safety": false,
+          "finding_ids": [
+            "3.10.1",
+            "3.10.2"
+          ]
+        }
+      ]
+    },
+    {
+      "area_id": "electrical",
+      "title": "Electrical (breaker not resetting)",
+      "state": "repair",
+      "safety": true,
+      "summary": "A few small electrical safety items, including a garage GFCI that won't reset.",
+      "next_step": "Swap alarms, add plates, and have the GFCI checked",
+      "approach_label": "DIY + electrician",
+      "cost_now": {
+        "low": 418,
+        "mid": 568,
+        "high": 784,
+        "approach": "pro",
+        "approach_note": "Cover plates and new smoke/CO alarms are DIY jobs. One electrician visit covers the GFCI and a check of the shower light's rating."
+      },
+      "can_wait_note": "The shower light can wait until the electrician confirms whether it's rated for wet areas.",
+      "cost_of_waiting": {
+        "1": {
+          "low": 29,
+          "mid": 39,
+          "high": 53
+        },
+        "5": {
+          "low": 91,
+          "mid": 125,
+          "high": 173
+        },
+        "10": {
+          "low": 134,
+          "mid": 186,
+          "high": 257
+        }
+      },
+      "p_fail": {
+        "1": 0.15,
+        "5": 0.4,
+        "10": 0.6,
+        "reason": "Alarms past 10 years lose sensitivity, and a GFCI that won't reset can point to a wiring fault that's cheaper to find early."
+      },
+      "risk_sentence": "Small jobs, best done this winter: alarms over 10 years old, a garage GFCI",
+      "crossover_year": 2034,
+      "replacement_window": null,
+      "replacement_cost": null,
+      "monthly_set_aside": null,
+      "confidence": "medium",
+      "confidence_note": "Medium confidence. These are common local jobs with well-known prices; the wiring behind the GFCI can't be seen until an electrician checks it.",
+      "finding_ids": [
+        "6.5.1",
+        "6.5.3",
+        "6.5.4",
+        "6.7.1",
+        "6.8.1"
+      ],
+      "basis": [
+        {
+          "kind": "handoff",
+          "ref": "systems.electrical.last_full_install",
+          "label": "Public records: electrical installed 2007 (build permit), none since"
+        },
+        {
+          "kind": "handoff",
+          "ref": "systems.electrical.unknowns",
+          "label": "Public records: service size and panel make are unknown"
+        },
+        {
+          "kind": "finding",
+          "ref": "6.5.1",
+          "label": "Your inspection: cover plates missing, garage (p. 17)"
+        },
+        {
+          "kind": "finding",
+          "ref": "6.5.3",
+          "label": "Your inspection: cover plates damaged, bedroom and living room (p. 18)"
+        },
+        {
+          "kind": "finding",
+          "ref": "6.5.4",
+          "label": "Your inspection: shower light may not be wet-rated (p. 18)"
+        },
+        {
+          "kind": "finding",
+          "ref": "6.7.1",
+          "label": "Your inspection: garage GFCI won't reset (p. 19)"
+        },
+        {
+          "kind": "finding",
+          "ref": "6.8.1",
+          "label": "Your inspection: smoke/CO alarms older than 10 years (p. 19)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:cover_plates_diy",
+          "label": "Local cost: cover plates (DIY)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:smoke_co_alarm_replace_diy",
+          "label": "Local cost: combination smoke/CO alarm (DIY)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:gfci_device_replace",
+          "label": "Local cost: diagnose and replace the garage GFCI, Denver (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:electrician_service_call",
+          "label": "Local cost: electrician service call, Denver (2026)"
+        },
+        {
+          "kind": "cost",
+          "ref": "costs:shower_light_wet_rated",
+          "label": "Local cost: wet-rated shower light, if needed"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:lifespan_smoke_co_alarms",
+          "label": "Typical life: smoke alarms 10 years (NFPA, Red Cross)"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:lifespan_gfci",
+          "label": "Typical life: GFCI outlets about 10–15 years"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:qq_panel_size",
+          "label": "Why panel size doesn't change these costs"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:p_fail_method",
+          "label": "How we estimate the chance of failure from age, the inspection and local weather"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:cost_of_waiting_method",
+          "label": "How we compare waiting with doing it on schedule, including yearly price rises"
+        },
+        {
+          "kind": "assumption",
+          "ref": "assumptions:simulation_method",
+          "label": "How we turn local price ranges into a likely range (many simulated outcomes)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "electrical_panel_size",
+          "text": "Do you know your electrical panel's size?",
+          "why": "Panel size matters if you add an EV charger or heat pump later. It doesn't change these costs.",
+          "answers": [
+            "100 amp",
+            "200 amp",
+            "Not sure"
+          ],
+          "effects": {
+            "100 amp": {
+              "mode": "none",
+              "factor": 1,
+              "note": "Good to know. This doesn't change the costs."
+            },
+            "200 amp": {
+              "mode": "none",
+              "factor": 1,
+              "note": "Good to know. This doesn't change the costs."
+            },
+            "Not sure": {
+              "mode": "none",
+              "factor": 1,
+              "note": "No problem. It's printed on the main breaker, and it doesn't change the costs."
+            }
+          }
+        }
+      ],
+      "safety_fixes": [
+        {
+          "id": "gfci_garage_check",
+          "finding_id": "6.7.1",
+          "fix": "Have an electrician check the garage GFCI",
+          "cost_label": "$110–$350 · pro",
+          "cost_max": 350,
+          "steps": [
+            "Unplug everything on that garage circuit and try the reset button once more.",
+            "If it still won't reset, book an electrician; it may be the outlet itself or a fault further along the circuit.",
+            "Ask them to check the shower light's rating in the same visit."
+          ]
+        },
+        {
+          "id": "cover_plates_garage",
+          "finding_id": "6.5.1",
+          "fix": "Add cover plates to the garage outlets",
+          "cost_label": "~$5 · 10 min",
+          "cost_max": 5,
+          "steps": [
+            "Count the garage outlets with no plate and note single or double.",
+            "Buy matching plates at any hardware store.",
+            "Turn off the breaker, then screw the plates on snugly."
+          ]
+        }
+      ],
+      "seasonal_tasks": [
+        {
+          "id": "alarms_winter_replace",
+          "season": "winter",
+          "text": "Replace smoke and CO alarms that are over 10 years old",
+          "safety": true,
+          "finding_ids": [
+            "6.8.1"
+          ]
+        },
+        {
+          "id": "garage_outlets_winter",
+          "season": "winter",
+          "text": "Add garage cover plates and have the GFCI checked",
+          "safety": true,
+          "finding_ids": [
+            "6.5.1",
+            "6.7.1"
+          ]
+        },
+        {
+          "id": "alarms_fall_test",
+          "season": "fall",
+          "text": "Test smoke and CO alarms when the clocks change",
+          "safety": true,
+          "finding_ids": [
+            "6.8.1"
+          ]
+        }
+      ]
+    }
+  ]
+}
