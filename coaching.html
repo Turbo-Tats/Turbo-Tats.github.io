@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coaching · Tatiana Crawford</title>
+<meta name="description" content="Tatiana Crawford coaches product managers and small teams adopting AI development. You bring a real problem, and you build it together until you can do it on your own.">
+<meta property="og:title" content="Coaching with Tatiana Crawford">
+<meta property="og:description" content="Learn to build with AI by building with someone who does it. Coaching for product managers and small teams.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.turbotats.com/coaching">
+<link rel="canonical" href="https://www.turbotats.com/coaching">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232A45D6'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3ETC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+/* Coaching page: the case-study reading column, with offer cards and a booking panel. Same tokens as index.html. */
+:root {
+  --bg: #F2F5F4; --surface: #FFFFFF; --ink: #13201E; --muted: #55625E; --line: #D3DBD8;
+  --accent: #2A45D6; --accent-soft: #E2E7FB; --pass: #0E7F57;
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --body: "IBM Plex Sans", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0E1513; --surface: #16201E; --ink: #E6EEEB; --muted: #9AA9A4; --line: #2A3633;
+    --accent: #93A5FF; --accent-soft: #1D2552; --pass: #4CCB9A; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0E1513; --surface: #16201E; --ink: #E6EEEB; --muted: #9AA9A4; --line: #2A3633;
+  --accent: #93A5FF; --accent-soft: #1D2552; --pass: #4CCB9A; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 1.05rem; line-height: 1.7;
+  padding-inline: clamp(16px, 5vw, 56px); padding-block: 0; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 2; background: var(--bg);
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+  max-width: 1120px; margin-inline: auto; padding-block: 18px; border-bottom: 1px solid var(--line); }
+.mark { font-family: var(--display); font-weight: 800; font-size: 1.1rem; color: var(--ink); text-decoration: none; }
+.back { font-size: 0.95rem; color: var(--muted); text-decoration: none; }
+.back:hover { color: var(--ink); }
+main { max-width: 860px; margin-inline: auto; padding-block: clamp(36px, 6vw, 72px) 40px; }
+.eyebrow { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.1; text-wrap: balance; letter-spacing: -0.02em; }
+h1 { font-size: clamp(2.3rem, 6vw, 3.6rem); font-weight: 800; margin: 12px 0 14px; letter-spacing: -0.035em; }
+.sub { font-size: 1.2rem; color: var(--muted); margin: 0; max-width: 36em; }
+h2 { font-size: 2rem; font-weight: 800; margin: 56px 0 12px; padding-top: 20px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.2rem; font-weight: 700; margin: 0 0 6px; }
+p { margin: 0 0 16px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
+.btn { display: inline-block; font: 500 1rem var(--body); color: var(--surface); background: var(--ink); text-decoration: none;
+  border-radius: 8px; padding: 11px 18px; }
+.btn:hover { background: var(--accent); }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 8px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; min-width: 0; }
+.card p { margin: 0; color: var(--muted); }
+.card .eyebrow { margin-bottom: 8px; }
+.steps { counter-reset: step; list-style: none; padding: 0; display: grid; gap: 12px; margin: 12px 0 20px; }
+.steps li { counter-increment: step; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px 14px 56px; position: relative; }
+.steps li::before { content: counter(step); position: absolute; left: 20px; top: 13px; font-family: var(--mono); font-weight: 500; color: var(--accent); font-size: 1.1rem; }
+.steps strong { font-weight: 600; }
+.offers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 8px 0 18px; }
+.offer { display: grid; grid-template-rows: auto auto 1fr auto; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; min-width: 0; }
+.offer h3 { margin: 0; }
+.offer p { margin: 0; color: var(--muted); font-size: 0.97rem; line-height: 1.55; }
+.offer .terms { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; align-items: baseline;
+  border-top: 1px dashed var(--line); padding-top: 12px; margin-top: 4px; }
+.offer .price { font-family: var(--mono); font-weight: 500; font-size: 1.3rem; letter-spacing: -0.02em; white-space: nowrap; }
+.offer .len { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+.proof { display: grid; gap: 14px; margin-top: 8px; }
+.faq { display: grid; gap: 22px; margin-top: 8px; }
+.faq p { margin: 0; color: var(--muted); }
+.book { background: var(--accent-soft); border-radius: 16px; padding: clamp(22px, 4vw, 34px); margin-top: 56px; }
+.book h2 { margin: 0 0 10px; padding: 0; border: 0; }
+.book p { max-width: 36em; }
+.book .actions { margin-top: 18px; }
+.end { max-width: 860px; margin-inline: auto; border-top: 1px solid var(--line); padding-block: 28px 48px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 760px) { .offers { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .pair { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="/">Tatiana Crawford</a>
+  <a class="back" href="/">← Home</a>
+</header>
+
+<main>
+  <p class="eyebrow">Coaching · For PMs and small teams</p>
+  <h1>Learn to build with AI by building with someone who does it.</h1>
+  <p class="sub">I coach product managers and small teams who are adopting AI development. We work on your real problem, side by side, until you can do it without me.</p>
+  <div class="actions">
+    <!-- TODO: point both booking buttons at the Calendly link once it's ready. Until then they go to the contact section. -->
+    <a class="btn" href="#book">Book a free 30-minute intro</a>
+    <a href="#offers">See the ways to work together</a>
+  </div>
+
+  <h2>Who I work with</h2>
+  <div class="pair">
+    <div class="card">
+      <p class="eyebrow">For PMs</p>
+      <h3>Product managers ready to level up</h3>
+      <p>You're a senior PM at a larger company. You can see AI changing the job, but your org isn't teaching you to build with it, and you don't have time to work it out alone. You want to come out of this able to turn an idea into a working prototype yourself.</p>
+    </div>
+    <div class="card">
+      <p class="eyebrow">For teams</p>
+      <h3>Small teams new to AI development</h3>
+      <p>Your team wants to build with tools like Claude Code but doesn't know where to start, or started and stalled. You want a working process your team owns long after our work together ends.</p>
+    </div>
+  </div>
+
+  <h2>How I work</h2>
+  <p>I'm a collaborator first and a coach second. We pick a real problem from your roadmap and build it together.</p>
+  <ol class="steps">
+    <li><strong>Start with your problem.</strong> We choose something you actually need to ship.</li>
+    <li><strong>Build it together.</strong> I work alongside you in Claude Code and explain each decision: how I frame the prompt, what I check, and where I don't trust the output.</li>
+    <li><strong>Hand over the keys.</strong> You drive while I coach. You finish with a working prototype and a workflow you can repeat on your own.</li>
+  </ol>
+  <p>I've been a product leader for more than 12 years. I still build every week, and that's what I teach.</p>
+
+  <h2 id="offers">Ways to work together</h2>
+  <p>Most clients start with a short, fixed-scope engagement. If it's a good fit, we can keep going on a monthly basis.</p>
+  <div class="offers">
+    <article class="offer">
+      <p class="eyebrow">For PMs</p>
+      <h3>Prototype Sprint</h3>
+      <p>Four 90-minute build sessions on one problem you bring, with async help between sessions. You leave with a working prototype and your own written workflow.</p>
+      <div class="terms"><span class="price">$1,200</span><span class="len">2 weeks</span></div>
+    </article>
+    <article class="offer">
+      <p class="eyebrow">For small teams</p>
+      <h3>Team Kickoff</h3>
+      <p>A review of how your team builds today, two live build sessions on a real feature, and a written playbook your team owns.</p>
+      <div class="terms"><span class="price">From $3,000</span><span class="len">3 weeks</span></div>
+    </article>
+    <article class="offer">
+      <p class="eyebrow">For PMs or teams</p>
+      <h3>Ongoing coaching</h3>
+      <p>A set number of hours each month for build sessions, reviews, and questions.</p>
+      <div class="terms"><span class="price">From $600/mo</span><span class="len">Monthly</span></div>
+    </article>
+  </div>
+  <p>Not sure which one fits? Start with a free 30-minute intro call.</p>
+
+  <h2>Proof</h2>
+  <!-- Testimonial goes here, at the top of this section, once it arrives. -->
+  <div class="proof">
+    <div class="card">
+      <h3>Moving a product team to AI-native development</h3>
+      <p>At Novi, I worked as a hands-on builder and helped my team move to development with Claude Code. We used that process to re-launch a legacy product in six weeks, ahead of schedule, with engineers deciding what to cut and rebuild. <a href="/#work">See the re-launch</a></p>
+    </div>
+    <div class="card">
+      <h3>Teaching a PM to prototype</h3>
+      <p>On a side project, I built a working prototype and walked a product leader at a large company through exactly how I did it. <a href="/#side">See the prototype</a></p>
+    </div>
+  </div>
+
+  <h2>Common questions</h2>
+  <div class="faq">
+    <div>
+      <h3>Do I need to know how to code?</h3>
+      <p>No. You need a real problem and a willingness to try things. I'll show you the rest.</p>
+    </div>
+    <div>
+      <h3>Can my company pay?</h3>
+      <p>Yes. I invoice companies directly, and the Prototype Sprint fits most learning and development budgets.</p>
+    </div>
+    <div>
+      <h3>How many clients do you take?</h3>
+      <p>Only a few at a time, so every client gets real attention. If I'm full, I'll tell you when I have an opening.</p>
+    </div>
+  </div>
+
+  <section class="book" id="book">
+    <h2>Ready to talk?</h2>
+    <p>Book a free 30-minute intro. Tell me what you're trying to build, and we'll figure out together whether I can help.</p>
+    <div class="actions">
+      <!-- TODO: replace with the Calendly link. -->
+      <a class="btn" href="/#contact">Book a free 30-minute intro</a>
+    </div>
+  </section>
+</main>
+
+<footer class="end">
+  <a href="/">← Back to home</a>
+  <span>Tatiana Crawford · Denver, Colorado</span>
+</footer>
+</body>
+</html>

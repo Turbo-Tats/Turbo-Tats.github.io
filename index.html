@@ -190,6 +190,17 @@ section { padding-block: clamp(40px, 6vw, 72px); border-top: 1px solid var(--lin
 .principle h3 { font-size: var(--step-1); letter-spacing: -0.01em; margin-bottom: 8px; }
 .principle p { color: var(--muted); max-width: 46ch; }
 
+/* ---------- Coaching ---------- */
+.coach {
+  display: grid; grid-template-columns: minmax(0, 1.6fr) auto; gap: clamp(18px, 3vw, 40px); align-items: center;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: clamp(20px, 3.5vw, 36px);
+}
+.coach h2 { font-size: var(--step-2); letter-spacing: -0.02em; margin-top: 10px; }
+.coach p:not(.eyebrow) { color: var(--muted); margin-top: 10px; max-width: 52ch; }
+.coach-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
+.btn { display: inline-block; font: 500 0.95rem var(--body); color: var(--surface); background: var(--ink); text-decoration: none; border-radius: 8px; padding: 10px 16px; }
+.btn:hover { background: var(--accent); }
+
 /* ---------- Experience ---------- */
 .roles { display: grid; gap: 0; }
 .roles .row {
@@ -218,7 +229,7 @@ button.copy:hover { background: var(--accent); }
 footer { padding-block: 28px 40px; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); margin-top: clamp(40px, 6vw, 72px); }
 
 @media (max-width: 860px) {
-  .hero, .case, .contact { grid-template-columns: minmax(0, 1fr); }
+  .hero, .case, .contact, .coach { grid-template-columns: minmax(0, 1fr); }
   .roles .row { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
@@ -237,6 +248,7 @@ footer { padding-block: 28px 40px; color: var(--muted); font-size: 0.85rem; bord
     <nav aria-label="Sections">
       <a href="#work">Work</a>
       <a href="#approach">Approach</a>
+      <a href="#coaching">Coaching</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -503,6 +515,19 @@ footer { padding-block: 28px 40px; color: var(--muted); font-size: 0.85rem; bord
       <div class="principle">
         <h3>Build it to learn it</h3>
         <p>I prototype and ship with Claude Code alongside engineering, so decisions come from working software instead of slides.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="coaching">
+    <div class="coach">
+      <div>
+        <p class="eyebrow">Coaching · For PMs and small teams</p>
+        <h2>I coach PMs and small teams who are adopting AI development.</h2>
+        <p>You bring a real problem, and we build it together in Claude Code until you can do it without me.</p>
+      </div>
+      <div class="coach-cta">
+        <a class="btn" href="coaching">See coaching</a>
       </div>
     </div>
   </section>
