@@ -6,13 +6,14 @@ Tatiana Crawford's portfolio site. GitHub Pages serves the `main` branch at http
 
 - `index.html`: the whole site. CSS design tokens at the top, page sections in the middle, and the knowledge-graph script at the bottom.
 - `smart-ingredients.html`: the full Smart Ingredients case study, served at `/smart-ingredients` (the old Squarespace URL still works). Long-form; the copy rules apply, and it can be rewritten for clarity. Images live in `images/smart-ingredients/`, and a figure hides itself until its image exists.
+- `coaching.html`: the coaching page, served at `/coaching`: who it's for, how it works, offers and prices, proof, FAQ, and a booking panel. Both booking buttons go to Calendly (https://calendly.com/turbotats/30min). Prices live only on this page. The testimonial slot is marked at the top of Proof.
 - `404.html`: the "That page moved" page for old links. Keep its colors in step with `index.html`.
 - `CNAME`: `www.turbotats.com`. Don't change it.
 - `CLAUDE.local.md` and `private/` exist only on Tatiana's machine (gitignored). They hold her private career context. See "Source of truth."
 
 ## Page structure (`index.html`)
 
-Sections, in order, by `id`: `top` (hero), `work` (case studies), `side` (side projects), `approach` (how I work), `experience`, `coverage`, `contact`.
+Sections, in order, by `id`: `top` (hero), `work` (case studies), `side` (side projects), `approach` (how I work), `coaching` (a short card linking to `/coaching`), `experience`, `coverage`, `contact`.
 
 - **Case study:** an `<article class="case">` with a `.body` (eyebrow label, `h3` title, problem paragraph, decision bullets, a `.role` "My role" line) and a `.readout` results panel (`.metric` rows: a short `<b>` figure plus a `<span>` label). Keep figures short enough to fit, like `99%`, `6 wks`, or `10 → 3`.
 - **Domains:** `.chip` tags in the hero.
